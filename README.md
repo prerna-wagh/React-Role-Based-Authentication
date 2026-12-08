@@ -1,16 +1,119 @@
-# React + Vite
+# React Role-Based Authentication
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application that demonstrates user authentication and role-based access control using React and React Router.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project allows users to log in based on their role (Admin or Employee). Each role has access to specific pages and features.
 
-## React Compiler
+The application uses React Context API to manage authentication state and React Router to handle navigation and protected routes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Login functionality with email and password.
+- Form validation.
+- Authentication state management using Context API.
+- Protected routes for authenticated users.
+- Role-based access control.
+- Dynamic navigation based on user role.
+- Logout functionality.
+- Unauthorized access handling.
+- Responsive user interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## User Roles and Permissions
+
+| Page | Admin | Employee |
+|---|---|---|
+| Dashboard | Yes | Yes |
+| User Management | Yes | No |
+| Employee List | Yes | No |
+| My Profile | Yes | Yes |
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- React Router DOM
+- Context API
+- HTML
+- CSS
+- Vite
+- Local Storage
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Login.jsx
+│   ├── Logout.jsx
+│   ├── Navbar.jsx
+│   ├── ProtectedRoute.jsx
+│   ├── RoleBasedroute.jsx
+│   └── Unauthorized.jsx
+│
+├── context/
+│   └── AuthContext.jsx
+│
+├── pages/
+│   ├── Admin.jsx
+│   ├── Dashboard.jsx
+│   ├── EmployeeList.jsx
+│   ├── MyProfile.jsx
+│   └── UserManagement.jsx
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+
+git clone https://github.com/prerna-wagh/React-Role-Based-Authentication.git
+
+2. Navigate to the project folder:
+
+
+cd React-Role-Based-Authentication
+
+
+3. Install dependencies:
+
+
+npm install
+
+
+4. Start the development server:
+
+
+npm run dev
+
+
+5. Open the local URL displayed in your terminal.
+
+Learning Outcomes
+
+Through this project, I practiced:
+
+React functional components and hooks.
+
+React Context API for state management.
+
+React Router and navigation.
+
+Protected routes.
+
+Authentication and authorization.
+
+Role-based access control.
+
+Local Storage.
+
+Author
+
+Prerna Wagh
+
+GitHub: prerna-wagh
