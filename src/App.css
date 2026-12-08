@@ -1,0 +1,378 @@
+
+/* =================================
+   1. GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f3e8ff);
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   2. LOGIN AND COMMON CARD
+================================= */
+
+#root > div:not(.page-container) {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+h1 {
+    color: #4338ca;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #312e81;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #475569;
+    margin: 20px 0 12px;
+}
+
+p {
+    color: #64748b;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   3. LOGIN FORM
+================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 5px rgba(99, 102, 241, 0.3);
+}
+
+
+/* =================================
+   4. BUTTONS
+================================= */
+
+button {
+    padding: 13px 22px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.3);
+}
+
+
+/* =================================
+   5. LINKS
+================================= */
+
+a {
+    display: inline-block;
+    color: #4f46e5;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+a:hover {
+    color: #7c3aed;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   6. LISTS
+================================= */
+
+ul {
+    list-style: none;
+    margin: 15px 0;
+}
+
+li {
+    background: #eef2ff;
+    padding: 12px;
+    margin-bottom: 9px;
+    border-radius: 8px;
+    color: #3730a3;
+}
+
+
+/* =================================
+   7. MAIN APPLICATION CONTAINER
+================================= */
+
+#root > .page-container {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 600px;
+    padding: 0;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+}
+
+
+/* =================================
+   8. NAVBAR
+================================= */
+
+.page-container .navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 30px;
+
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar h2,
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   9. NAVIGATION LINKS
+================================= */
+
+.page-container .navbar .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.page-container .navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+
+    display: inline-block;
+    margin: 0;
+    padding: 10px 0;
+
+    white-space: nowrap;
+}
+
+.page-container .navbar .nav-links a:hover {
+    color: #ddd6fe;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   10. LOGOUT BUTTON
+================================= */
+
+.page-container .navbar .nav-links button {
+    background: #ef4444;
+    color: white;
+
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+
+    margin: 0;
+    white-space: nowrap;
+}
+
+.page-container .navbar .nav-links button:hover {
+    background: #dc2626;
+}
+
+
+/* =================================
+   11. DASHBOARD CONTENT
+================================= */
+
+.dashboard-content {
+    width: 100%;
+    min-height: 450px;
+    padding: 50px;
+
+    background: #f8faff;
+    text-align: left;
+}
+
+.dashboard-content h1 {
+    color: #4338ca;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.dashboard-content h2 {
+    color: #312e81;
+    margin-bottom: 15px;
+}
+
+.dashboard-content h3 {
+    margin-bottom: 15px;
+}
+
+.dashboard-content p {
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+
+/* =================================
+   12. TABLE DESIGN
+================================= */
+
+.dashboard-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dashboard-content th,
+.dashboard-content td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dashboard-content th {
+    background: #4338ca;
+    color: white;
+}
+
+.dashboard-content tr:hover {
+    background: #eef2ff;
+}
+
+
+/* =================================
+   13. UNAUTHORIZED PAGE
+================================= */
+
+#root > div:not(.page-container):has(h1) {
+    text-align: center;
+}
+
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 750px) {
+
+    #root {
+        padding: 15px;
+    }
+
+    #root > .page-container {
+        min-height: 500px;
+    }
+
+    .page-container .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .page-container .navbar .nav-links {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .dashboard-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #root > div:not(.page-container) {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .navbar h2 {
+        font-size: 21px;
+    }
+
+    .page-container .navbar .nav-links {
+        gap: 10px;
+    }
+
+    .page-container .navbar .nav-links a {
+        font-size: 13px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+        overflow-x: auto;
+    }
+}
